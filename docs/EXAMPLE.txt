@@ -1,0 +1,94 @@
+===== EXAMPLE: How to Use Autofill =====
+
+Below are examples of how to use the autofill feature. Copy any of these
+into the notepad and press Ctrl+E to see the magic happen!
+
+---
+
+EXAMPLE 1: Contact Information
+==============================
+
+Hi, my name is [AUTO:name]
+You can reach me at [AUTO:email]
+Phone: [AUTO:phone]
+Address: [AUTO:address]
+
+After autofill (Ctrl+E), it becomes:
+
+Hi, my name is Your Name
+You can reach me at your.email@example.com
+Phone: +1-555-0123
+Address: 123 Main Street, City, State 12345
+
+---
+
+EXAMPLE 2: Meeting Notes Template
+==================================
+
+Meeting Date: [AUTO:date]
+Attendee: [AUTO:name]
+Email: [AUTO:email]
+
+Notes:
+- Discussion point 1
+- Discussion point 2
+- Action items assigned to [AUTO:name]
+
+---
+
+EXAMPLE 3: Multiple Replacements
+=================================
+
+Dear [AUTO:name],
+
+Thank you for contacting us at [AUTO:email].
+
+Our office is located at:
+[AUTO:address]
+
+You can also call us at [AUTO:phone].
+
+Best regards,
+The Team
+
+---
+
+CUSTOM PATTERNS:
+================
+
+You can add your own phrases! Go to Autofill > Manage Phrases and add:
+
+Key: company
+Value: ACME Corporation
+
+Then use it like:
+[AUTO:company] was founded in 2020.
+
+After autofill:
+ACME Corporation was founded in 2020.
+
+---
+
+CHANGE SYMBOLS:
+===============
+
+Don't like [AUTO:key]? Go to Autofill > Settings and change to:
+Opening: /* AUTO:
+Closing: */
+
+Then use patterns like:
+My email is /* AUTO: email */
+
+---
+
+TIPS:
+=====
+1. Use meaningful key names (email, phone, company, etc.)
+2. One autofill pattern per line for clarity
+3. Preview in Manage Phrases before using
+4. You can edit autofill_config.json for bulk updates
+5. Create template files with patterns for reuse
+
+---
+
+Try it now! Paste one of these examples into the notepad and press Ctrl+E

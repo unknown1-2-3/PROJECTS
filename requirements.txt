@@ -1,0 +1,6 @@
+# Requirements for Notepad App
+# No external packages required!
+# Just Python 3.6+ with tkinter (usually included)
+
+# For development/testing only:
+# pytest>=7.0  # Uncomment if you want to add unit tests
